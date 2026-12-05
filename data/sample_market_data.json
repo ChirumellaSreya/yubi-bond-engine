@@ -1,0 +1,22 @@
+{
+  "valuation_date": "2026-06-15",
+  "settlement_days": 1,
+  "calendar": "INDIA_FIMMDA",
+  "day_count": "ACT/365F",
+  "interpolation": "MONOTONE_PCHIP",
+  "curve_type": "PAR",
+  "par_frequency": 2,
+  "short_rate_volatility": 0.014,
+  "points": [
+    {"tenor_years": 0.25, "rate": 0.0645},
+    {"tenor_years": 0.5, "rate": 0.0655},
+    {"tenor_years": 1.0, "rate": 0.0668},
+    {"tenor_years": 2.0, "rate": 0.0682},
+    {"tenor_years": 3.0, "rate": 0.0695},
+    {"tenor_years": 5.0, "rate": 0.0712},
+    {"tenor_years": 7.0, "rate": 0.0724},
+    {"tenor_years": 10.0, "rate": 0.0736},
+    {"tenor_years": 15.0, "rate": 0.0748},
+    {"tenor_years": 30.0, "rate": 0.0756}
+  ]
+}

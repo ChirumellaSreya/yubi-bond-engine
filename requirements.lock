@@ -1,0 +1,16 @@
+# Strictly pinned dependency lockfile matching Python 3.13.5 runtime
+annotated-types==0.8.0
+click==8.5.0
+markdown-it-py==4.2.0
+mdurl==0.1.2
+mpmath==1.3.0
+numpy==2.3.2
+pydantic==2.14.1
+pydantic_core==2.50.1
+Pygments==2.19.2
+rich==15.0.0
+scipy==1.16.1
+shellingham==1.5.4
+typer==0.27.2
+typing-inspection==0.4.4
+typing_extensions==4.16.0

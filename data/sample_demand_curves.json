@@ -1,0 +1,37 @@
+[
+  {
+    "bond_id": "IN-GSEC-7.18-2033",
+    "model_type": "ISOELASTIC",
+    "target_issue_size": 5000.0,
+    "min_price": 80.0,
+    "max_price": 115.0,
+    "base_quantity": 6200.0,
+    "reference_price": 100.0,
+    "elasticity": -3.2
+  },
+  {
+    "bond_id": "CORP-AAA-STUB-2031",
+    "model_type": "LOGISTIC",
+    "target_issue_size": 1500.0,
+    "min_price": 85.0,
+    "max_price": 115.0,
+    "max_quantity": 3200.0,
+    "midpoint_price": 101.0,
+    "steepness": 0.45
+  },
+  {
+    "bond_id": "BANK-CALLABLE-T2-2036",
+    "model_type": "ORDER_BOOK",
+    "target_issue_size": 1000.0,
+    "min_price": 92.0,
+    "max_price": 106.0,
+    "order_book": [
+      {"clean_price": 104.0, "incremental_quantity": 200.0},
+      {"clean_price": 102.0, "incremental_quantity": 350.0},
+      {"clean_price": 100.5, "incremental_quantity": 400.0},
+      {"clean_price": 99.5, "incremental_quantity": 500.0},
+      {"clean_price": 98.0, "incremental_quantity": 650.0},
+      {"clean_price": 95.0, "incremental_quantity": 900.0}
+    ]
+  }
+]
